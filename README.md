@@ -9,6 +9,10 @@ A strict local image/box pipeline with explicit CPU regression training. **This 
 - No held-out quality or default-network convergence was evaluated for the regression model; mean pair IoU/MSE/MAE are reported, not mAP.
 - 26 tests, 97% statement coverage (reduced-stack CNN train/save/reload, coordinate conventions, group splitting). Coverage is engineering evidence, not detection quality.
 
+![Development IoU by epoch](docs/figures/car-dev-iou.png)
+
+This repository's own single-box model over 120 epochs on 19 training photos (`docs/quality-output.json`): development mean IoU reaches 0.301, which is why the README calls it a baseline and not a detector. The useful route here is the pinned pretrained YOLOS-tiny demo (21/24 photos detected, mean IoU 0.7484).
+
 ## Quickstart (fresh clone, about 1 minute)
 
 Needs Python 3.11 or 3.12 (locked wheels have no 3.13+ build), internet for the first install/downloads, ~2 GB free RAM.
